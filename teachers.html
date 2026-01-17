@@ -1,45 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Our Teachers</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Teachers</title>
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+<input type="checkbox" id="menu-toggle">
+
 <header>
-    <nav>
-        <h1>Expert Faculty</h1>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="toppers.html">Toppers</a></li>
-            <li><a href="teachers.html">Teachers</a></li>
-            <li><a href="courses.html">Courses</a></li>
-        </ul>
-    </nav>
+    <label for="menu-toggle" class="menu-btn">☰</label>
+    <h1>Our Faculty</h1>
 </header>
 
-<section class="section">
-    <h2>Our Teachers</h2>
+<div class="sidebar">
+    <a href="index.html">Home</a>
+    <a href="teachers.html">Teachers</a>
+</div>
 
-    <div class="card-grid">
-        <div class="card">
-            <img src="https://via.placeholder.com/300">
-            <h3>Mr. H. Balyan</h3>
-            <p>Maths – 10+ Years Experience</p>
-        </div>
+<section class="teachers-section">
+    <h2>Meet Our Faculty</h2>
+    <div class="slider-wrapper">
+        <div class="slider">
+            <div class="teacher-card">
+                <img src="https://i.imgur.com/1X6R0kP.png">
+                <h3>H. Balyan</h3>
+                <p>Mathematics</p>
+            </div>
+            <div class="teacher-card">
+                <img src="https://i.imgur.com/9QO6N5k.png">
+                <h3>Neha Sharma</h3>
+                <p>Reasoning</p>
+            </div>
+            <div class="teacher-card">
+                <img src="https://i.imgur.com/0Clfnu7.png">
+                <h3>Rohit Verma</h3>
+                <p>General Studies</p>
+            </div>
+            <div class="teacher-card">
+                <img src="https://i.imgur.com/8Km9tLL.png">
+                <h3>Anjali Gupta</h3>
+                <p>English</p>
+            </div>
 
-        <div class="card">
-            <img src="https://via.placeholder.com/300">
-            <h3>Mrs. Neha</h3>
-            <p>Reasoning Expert</p>
+            <!-- duplicate -->
+            <div class="teacher-card">
+                <img src="https://i.imgur.com/1X6R0kP.png">
+                <h3>H. Balyan</h3>
+                <p>Mathematics</p>
+            </div>
         </div>
     </div>
 </section>
-
-<footer>
-    <p>Quality Education with Results</p>
-</footer>
-
 
 </body>
 </html>
